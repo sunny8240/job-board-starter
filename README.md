@@ -20,6 +20,13 @@ returns a clear error if an unknown job ID is sent.
 
 Node.js 20 or newer is required. No packages need to be installed.
 
+The repository can be cloned with:
+
+```text
+git clone https://github.com/sunny8240/job-board-starter.git
+cd job-board-starter
+```
+
 From the project folder, run:
 
 ```text
